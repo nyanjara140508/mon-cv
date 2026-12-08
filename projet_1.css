@@ -1,0 +1,366 @@
+/* CONFIGURATION GENERALE */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #e5e8e7;
+    font-family: Arial, Helvetica, sans-serif;
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+
+    padding: 60px 20px;
+}
+
+
+/* FEUILLE DU CV */
+
+.cv {
+    width: 210mm;
+    min-height: 297mm;
+
+    background: white;
+
+    padding: 10mm 8mm;
+
+    position: relative;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.12),
+        0 35px 70px rgba(0, 0, 0, 0.08);
+
+    border-radius: 3px;
+
+}
+
+
+/* DECORATION VERTE */
+
+.decoration {
+    position: absolute;
+
+    top: 0;
+    right: 14mm;
+
+    width: 19mm;
+    height: 42mm;
+
+    background: #d6e3dc;
+
+    border-radius: 0 0 25px 25px;
+}
+
+
+/* EN-TETE */
+
+.header {
+    display: flex;
+    align-items: center;
+
+    gap: 8mm;
+
+    margin-top: 0;
+    margin-bottom: 11mm;
+
+    position: relative;
+    z-index: 1;
+}
+
+
+/* PHOTO */
+
+.photo-container {
+    width: 46mm;
+    height: 46mm;
+
+    border-radius: 50%;
+
+    border: 2mm solid #193440;
+
+    padding: 1px;
+
+    flex-shrink: 0;
+
+    overflow: hidden;
+}
+
+.photo-container img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    border-radius: 50%;
+}
+
+
+/* IDENTITE */
+
+.identite h1 {
+    color: #596f79;
+
+    font-size: 19px;
+
+    font-weight: 800;
+
+    margin-bottom: 7px;
+}
+
+.identite h2 {
+    color: #202f38;
+
+    font-size: 16px;
+
+    font-weight: 500;
+}
+
+
+/* CONTACT */
+
+
+.contact {
+    display: flex;
+
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 10px 0;
+
+    border-top: 3px solid #d9e3dd;
+    border-bottom: 3px solid #d9e3dd;
+
+    font-size: 10px;
+
+    color: #24343c;
+
+    margin-bottom: 7mm;
+}
+
+
+/* TITRES */
+
+h3 {
+    font-size: 14px;
+
+    letter-spacing: 1px;
+
+    font-weight: 800;
+
+    color: #243640;
+
+    margin-bottom: 12px;
+}
+
+
+/* PROFIL */
+
+.profil {
+    border-bottom: 3px solid #d9e3dd;
+
+    padding-bottom: 14px;
+
+    margin-bottom: 8mm;
+}
+
+.profil p {
+    font-size: 12px;
+
+    line-height: 1.7;
+
+    color: #26343c;
+
+    text-align: justify;
+}
+
+
+/* ORGANISATION DES COLONNES */
+
+.contenu {
+    display: grid;
+
+    grid-template-columns: 2fr 0.85fr;
+
+    gap: 12mm;
+}
+
+
+/* FORMATION */
+
+.diplome {
+    margin-bottom: 15px;
+
+    position: relative;
+}
+
+.diplome-titre {
+    color: #243640;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    line-height: 1.4;
+
+    padding-right: 65px;
+}
+
+.diplome span {
+    position: absolute;
+
+    right: 0;
+    top: 0;
+
+    font-size: 11px;
+
+    color: #596d77;
+}
+
+.diplome p {
+    font-size: 11px;
+
+    font-style: italic;
+
+    color: #65747a;
+
+    margin-top: 5px;
+
+    line-height: 1.4;
+}
+
+
+/* COLONNE DROITE */
+
+.competences section {
+    margin-bottom: 23px;
+}
+
+.competences h3 {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.competences ul {
+    padding-left: 17px;
+}
+
+.competences li {
+    font-size: 11px;
+
+    color: #26343c;
+
+    margin-bottom: 5px;
+}
+
+.competences p {
+    font-size: 11px;
+
+    color: #26343c;
+
+    line-height: 1.6;
+
+    margin-bottom: 3px;
+}
+
+.competences strong {
+    font-weight: 700;
+}
+
+
+/* ADAPTATION AUX PETITS ECRANS */
+
+@media screen and (max-width: 750px) {
+
+    body {
+        padding: 15px 8px;
+    }
+
+    .cv {
+        width: 100%;
+        min-height: 1000px;
+
+        padding: 25px 18px;
+    }
+
+    .header {
+        gap: 15px;
+    }
+
+    .photo-container {
+        width: 100px;
+        height: 100px;
+    }
+
+    .identite h1 {
+        font-size: 15px;
+    }
+
+    .identite h2 {
+        font-size: 12px;
+    }
+
+    .contact {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .contenu {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 15px;
+    }
+
+}
+
+
+/* IMPRESSION */
+
+@media print {
+
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .cv {
+        box-shadow: none;
+        border-radius: 0;
+
+        width: 210mm;
+        min-height: 297mm;
+    }
+
+}
+
+.contact a {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+
+    color: #243640;
+    text-decoration: none;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact a:hover {
+    color: #8aa99a;
+    text-decoration: underline;
+}
+
+.contact a:hover {
+    color: #8aa99a;
+}
+
+.contact svg {
+    width: 13px;
+    height: 13px;
+    flex-shrink: 0;
+}
