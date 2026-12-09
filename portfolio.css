@@ -1,0 +1,183 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    }
+
+body {
+background: #f2f4f1;
+font-family: Arial, sans-serif;
+color: #263a3c;
+}
+
+/* NAVIGATION */
+
+header {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 25px 9%;
+border-bottom: 1px solid #dce3de;
+}
+
+header h2 {
+letter-spacing: 3px;
+}
+
+nav {
+display: flex;
+gap: 25px;
+}
+
+nav a {
+text-decoration: none;
+color: #526466;
+font-size: 13px;
+}
+
+/* PRESENTATION */
+
+main {
+width: 82%;
+max-width: 1000px;
+margin: auto;
+}
+
+.presentation {
+padding: 85px 0;
+}
+
+.numero {
+color: #8aa99a;
+letter-spacing: 3px;
+font-size: 11px;
+margin-bottom: 25px;
+}
+
+h1 {
+font-size: 55px;
+line-height: 1.2;
+margin-bottom: 20px;
+}
+
+h1 span {
+color: #8aa99a;
+}
+
+.presentation h3 {
+font-weight: normal;
+margin-bottom: 18px;
+}
+
+.presentation p:last-child {
+max-width: 550px;
+color: #718083;
+line-height: 1.8;
+}
+
+/* SECTIONS */
+
+section:not(.presentation) {
+padding: 45px 0;
+border-top: 1px solid #dce3de;
+}
+
+section h2 {
+font-size: 27px;
+margin-bottom: 25px;
+}
+
+/* COMPETENCES */
+
+.liste {
+display: flex;
+flex-wrap: wrap;
+gap: 12px;
+}
+
+.liste span {
+background: white;
+padding: 13px 20px;
+font-size: 13px;
+border: 1px solid #e0e7e2;
+}
+
+/* PROJETS */
+
+.projet {
+background: white;
+padding: 25px;
+margin-bottom: 15px;
+}
+
+.projet h3 {
+margin-bottom: 12px;
+font-size: 17px;
+}
+
+.projet p {
+color: #718083;
+font-size: 13px;
+line-height: 1.8;
+}
+
+.projet small {
+display: block;
+margin-top: 15px;
+color: #8aa99a;
+}
+
+/* CONTACT */
+
+.contact {
+text-align: center;
+background: #263a3c;
+color: white;
+padding: 45px 20px !important;
+margin-top: 30px;
+}
+
+.contact p {
+color: #c0ceca;
+margin-bottom: 25px;
+}
+
+.contact a {
+display: inline-block;
+color: white;
+text-decoration: none;
+border: 1px solid #8aa99a;
+padding: 12px 18px;
+margin: 5px;
+font-size: 12px;
+}
+
+/* FOOTER */
+
+footer {
+text-align: center;
+padding: 25px;
+font-size: 11px;
+color: #81908a;
+}
+
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+header {
+padding: 20px 5%;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+nav {
+    gap: 15px;
+}
+main {
+    width: 90%;
+}
+h1 {
+    font-size: 38px;
+}
+
+}
